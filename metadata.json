@@ -1,0 +1,5 @@
+{
+  "name": "Coffee POS System หลัก",
+  "description": "A modern Point of Sale system for a cafe with Firebase Authentication, Firestore integration, and a responsive Tailwind CSS design.",
+  "requestFramePermissions": []
+}
